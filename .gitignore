@@ -1,0 +1,13 @@
+# data (not redistributed; copyright of publishers/authors)
+/catalog/
+/index/
+/toc/
+/.cache/
+
+# python
+__pycache__/
+*.pyc
+
+# local env / secrets
+.env
+OPENALEX_API_KEY

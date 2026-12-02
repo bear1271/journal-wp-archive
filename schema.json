@@ -1,0 +1,30 @@
+{
+  "description": "Unified record schema for the journal / working-paper catalog. One JSON object per line in catalog/**/*.jsonl.",
+  "required": ["id", "source", "title", "year"],
+  "properties": {
+    "id": "Stable unique id: lowercase DOI for journal articles, 'nber-w#####' for NBER, 'arxiv-XXXX.XXXXX' for arXiv.",
+    "source": "crossref | nber | arxiv",
+    "group": "political_science | economics | working_papers",
+    "journal_key": "apsr | ajps | jop | aer | econometrica | jpe | qje | restud | aej-applied | aej-macro | aej-micro | aej-policy | aer-insights | nber | arxiv",
+    "journal": "Full journal or series name",
+    "volume": "Journal volume (journals only)",
+    "issue": "Journal issue (journals only)",
+    "pages": "Page range or article number (journals only)",
+    "number": "NBER working paper number, e.g. w36062 (NBER only)",
+    "title": "Title, plain text",
+    "authors": "Array of author names",
+    "abstract": "Abstract, plain text, or null when unavailable",
+    "abstract_source": "crossref | openalex | nber-bulk | arxiv | null",
+    "published_date": "ISO date YYYY-MM-DD",
+    "year": "Integer publication year (file bucket)",
+    "doi": "DOI when known",
+    "url": "Canonical landing page",
+    "type": "Crossref item type (journals only)",
+    "primary_category": "arXiv primary category (arXiv only)",
+    "categories": "arXiv category list (arXiv only)",
+    "jel": "JEL codes (NBER only)",
+    "published_doi": "DOI of the published version, when linked (NBER only)",
+    "journal_ref": "Published-version reference string (arXiv only)",
+    "fetched_at": "ISO timestamp of local capture"
+  }
+}
