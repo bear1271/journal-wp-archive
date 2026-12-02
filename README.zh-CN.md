@@ -145,4 +145,6 @@ python scripts/build_index.py && python scripts/render_toc.py
 
 ## 许可证
 
-代码尚未选定许可证。在添加 `LICENSE` 文件之前，保留所有权利。
+代码采用 [MIT 许可证](LICENSE)，版权所有 (c) 2026 bear1271。
+
+该许可仅覆盖本仓库的代码与文档；采集到的摘要与元数据版权仍归各自权利人所有。

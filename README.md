@@ -145,4 +145,6 @@ Each record is one JSON object per line; field definitions are in `schema.json`.
 
 ## License
 
-No license has been chosen yet for the code. Until a `LICENSE` file is added, all rights are reserved.
+Code is released under the [MIT License](LICENSE). Copyright (c) 2026 bear1271.
+
+The license covers this repository's code and documentation only; harvested abstracts and metadata remain under the rights of their respective holders.
